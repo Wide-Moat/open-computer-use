@@ -11,7 +11,7 @@ MCP server that gives any LLM its own computer — managed Docker workspaces wit
 
 > **ARCHIVED.** This repository is no longer developed or maintained. It receives no fixes, no security updates and no dependency updates, and issues and pull requests are closed. Do not run it in production.
 >
-> Open Computer Use was a proof of concept for giving an LLM a real computer. Its successor is [Wide Moat](https://widemoat.ai): Open WebUI with Open Terminal, a browser, and a Kubernetes sandbox isolated with gVisor, with ingress sidecars and egress through a MITM proxy. The isolation and credential-handling problems listed under [Known limitations](#known-limitations) are addressed in that architecture, not in this codebase. Try it at [ai.lab.widemoat.ai](https://ai.lab.widemoat.ai).
+> Open Computer Use was a proof of concept for giving an LLM a real computer. Its successor is [Wide Moat](https://widemoat.ai): Open WebUI with Open Terminal, a browser, and a Kubernetes sandbox isolated with gVisor, with ingress sidecars and egress through a MITM proxy. The isolation and credential-handling problems listed under [Known limitations](#known-limitations) are addressed in that architecture, not in this codebase. Get a computer for Claude at [Wide Moat Cloud](https://widemoat.ai/cloud?utm_source=github&utm_medium=readme&utm_campaign=open-computer-use&utm_content=top), from €29 a month, or try the free chat at [ai.lab.widemoat.ai](https://ai.lab.widemoat.ai).
 >
 > The code stays available under FSL-1.1-Apache-2.0: use it, fork it, self-host it. Each release converts to Apache-2.0 two years after publication.
 
@@ -91,7 +91,8 @@ See [docs/FEATURES.md](docs/FEATURES.md) for architecture details and [docs/SCRE
 
 | Path | URL | What you need | Best for |
 |------|-----|---------------|----------|
-| **Free online demo** — Open WebUI + Computer Use, models included | **[ai.lab.widemoat.ai](https://ai.lab.widemoat.ai)** | GitHub or Google sign-in | Trying it end-to-end in 30 seconds |
+| **Wide Moat Cloud** — a computer in your browser with Claude Code and Codex installed | **[widemoat.ai/cloud](https://widemoat.ai/cloud?utm_source=github&utm_medium=readme&utm_campaign=open-computer-use&utm_content=table)** | GitHub or Google sign-in, from €29 a month | Work that keeps going after you close your laptop |
+| **Free chat** — Open WebUI + Computer Use, models included | **[ai.lab.widemoat.ai](https://ai.lab.widemoat.ai)** | GitHub or Google sign-in | Trying it end-to-end in 30 seconds |
 | **Self-host** | [Quick Start](#quick-start) below | Docker, ~15 min first build | Full control, air-gapped, heavy use |
 
 OAuth only — no email/password, no SMS. On `ai.lab.widemoat.ai` models are bundled as a free convenience. The hosted MCP endpoint is offline; see [docs/CLOUD.md](docs/CLOUD.md).
@@ -445,7 +446,7 @@ The repository is archived and accepts no contributions. See [CONTRIBUTING.md](C
 
 ## Community
 
-- **Successor**: [widemoat.ai](https://widemoat.ai), demo at [ai.lab.widemoat.ai](https://ai.lab.widemoat.ai)
+- **Successor**: [Wide Moat Cloud](https://widemoat.ai/cloud?utm_source=github&utm_medium=readme&utm_campaign=open-computer-use&utm_content=links), free chat at [ai.lab.widemoat.ai](https://ai.lab.widemoat.ai)
 - **Contact**: developer@widemoat.ai
 
 ## License
